@@ -1,0 +1,19 @@
+# Dataverse connection
+dataverse:
+  url: "https://ktcs-admin.crm.dynamics.com/"
+  auth:
+    tenantId: "1f464a6f-1e1a-4c3e-a0b8-35cd12fc5e67"
+    clientId: "dae15296-6a98-4ff4-9d18-34e64f7a02e7"
+    # clientSecret: loaded from DATAVERSE_CLIENT_SECRET env var
+
+# Output options
+output:
+  dir: "./generated"
+  barrel: true # emit index.ts re-exporting all entity types
+
+# Entities to generate types for (logical names)
+entities:
+  - account
+  - contact
+  # - incident
+  # - your_custom_entity

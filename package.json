@@ -1,0 +1,28 @@
+{
+  "name": "dataverse-types-builder",
+  "version": "1.0.0",
+  "description": "Generate TypeScript types from Dataverse Web API metadata",
+  "main": "dist/cli.js",
+  "bin": {
+    "typesbuilder": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "generate": "ts-node src/cli.ts generate"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.16.0",
+    "axios": "^1.7.0",
+    "commander": "^12.1.0",
+    "dotenv": "^17.3.1",
+    "prettier": "^3.4.0",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.7.0"
+  }
+}
